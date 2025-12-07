@@ -1,0 +1,25 @@
+body{
+background-image:image(images/m);
+}
+    #vemo{
+    float: right;
+}
+#demo{
+    float: left;
+}
+
+
+
+#femo{
+    float: right;
+}
+#kola{
+    float: left;
+}
+
+nav{
+    text-align: right;
+    padding: 20px;
+    border-collapse: collapse;
+    
+}
